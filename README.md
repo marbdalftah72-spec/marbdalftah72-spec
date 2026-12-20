@@ -4,7 +4,7 @@
 
 ### AI Engineer · Egypt
 
-**Machine learning · Reinforcement learning · Computer vision · Systems that actually run**
+**Machine learning · Reinforcement learning · Computer vision**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/)
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marbdalftah72-spec.github.io/portfolio/)
@@ -19,12 +19,12 @@
 ## About
 
 I am an Artificial Intelligence Engineer based in Egypt. I build projects end to end:
-the algorithm, the tests that prove it works, and the numbers that say whether it does.
+the algorithm and the numbers reported in each repository.
 
 My work spans machine learning and reinforcement learning, classical AI search, computer
 vision and image processing, statistical data analysis, C++ systems, embedded systems,
-computer architecture, and enterprise network design. The repositories below favour runnable
-code, reproducible notebooks, and results quoted from actual runs over descriptions of what
+computer architecture, and network design. The repositories below favour documented
+code, reproducible notebooks, and results quoted from the repositories over descriptions of what
 code is supposed to do.
 
 ## Skills
@@ -70,8 +70,8 @@ code is supposed to do.
 |---|---|---|
 | [**algorithms-encyclopedia-benchmark-lab**](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | Classic algorithms and data structures from scratch in pure Python (stdlib only): complexity proof notes, property tests vs brute-force oracles, benchmarks vs naive baselines | 21,613 lines, 8 modules, 323 tests |
 | [**arabic-ai-research-platform**](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | Arabic AI research platform with benchmarks, documentation and web UI | Runnable modules, examples and tests in the repo |
-| [**ml-research-engineering-lab**](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | ML research engineering lab: framework code, examples and tests | Tested framework code in the repo |
-| [**data-analysis-platform**](https://github.com/marbdalftah72-spec/data-analysis-platform) | Data analysis platform: dataframe core, statistics engine, SQL executor | Runnable core with tests in the repo |
+| [**ml-research-engineering-lab**](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | ML research engineering lab: framework code, examples and tests | Framework code in the repo |
+| [**data-analysis-platform**](https://github.com/marbdalftah72-spec/data-analysis-platform) | Data analysis platform: dataframe core, statistics engine, SQL executor | Core implementation in the repo |
 | [**AI-Search-Algorithms-Pathfinding**](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | BFS, DFS, uniform-cost, greedy best-first and A* behind one result interface, benchmarked on the AIMA Romania map and generated mazes | A* optimal on 30/30 mazes, 37% fewer nodes than UCS; 11 tests |
 | [**inventory-optimization-rl**](https://github.com/marbdalftah72-spec/inventory-optimization-rl) | Inventory control with tabular Q-learning, a NumPy DQN and a NumPy PPO, against a hand-tuned base-stock baseline | Q-learning 631.4 mean reward vs 623.9 for the best hand-tuned policy, 100 episodes |
 | [**Advanced-Machine-Learning-Suite**](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) | Churn classification benchmark plus Q-learning and a DQN in one executed notebook | ROC-AUC 0.9040 (gradient boosting); Q-learning 78.5% greedy success on slippery FrozenLake |
@@ -112,11 +112,11 @@ code is supposed to do.
 - [16bit-Basic-Computer-Hardwired-CPU](https://github.com/marbdalftah72-spec/16bit-Basic-Computer-Hardwired-CPU) — Mano-style 16-bit processor with hardwired control unit in Logisim Evolution
 - [Analog-Electronics-Summing-Amplifier](https://github.com/marbdalftah72-spec/Analog-Electronics-Summing-Amplifier) — Dual-sign summing amplifier design and op-amp simulation
 - [Automatic-Sensor-Gate-Embedded-System](https://github.com/marbdalftah72-spec/Automatic-Sensor-Gate-Embedded-System) — Motion-detection gate control with sensor interface and motor actuation
-- [Enterprise-Network-Design-Cisco-Packet-Tracer](https://github.com/marbdalftah72-spec/Enterprise-Network-Design-Cisco-Packet-Tracer) — Enterprise network topology with OSPF/RIP, VLANs, STP, DHCP and NAT
+- [Enterprise-Network-Design-Cisco-Packet-Tracer](https://github.com/marbdalftah72-spec/Enterprise-Network-Design-Cisco-Packet-Tracer) — Network topology with OSPF/RIP, VLANs, STP, DHCP and NAT
 
 ### New: Labs, Arabic AI & Full-Stack Systems
 
-- [algorithms-encyclopedia-benchmark-lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) — Algorithms encyclopedia with runnable modules, benchmarks and visualizers
+- [algorithms-encyclopedia-benchmark-lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) — Algorithms encyclopedia with modules, benchmarks and visualizers
 - [ml-research-engineering-lab](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) — ML research engineering lab: framework code, examples and tests
 - [data-analysis-platform](https://github.com/marbdalftah72-spec/data-analysis-platform) — Data analysis platform: dataframe core, statistics engine, SQL executor
 - [database-systems-engineering-lab](https://github.com/marbdalftah72-spec/database-systems-engineering-lab) — Database systems lab: storage, indexing, query execution, benchmarks
@@ -125,7 +125,7 @@ code is supposed to do.
 - [arabic-invoice-pipeline](https://github.com/marbdalftah72-spec/arabic-invoice-pipeline) — Arabic invoice processing pipeline with samples and tests
 - [lecture-qa-assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant) — Lecture Q&A assistant over course material
 - [local-ai-chat-client](https://github.com/marbdalftah72-spec/local-ai-chat-client) — Local AI chat client
-- [student-risk-predictor](https://github.com/marbdalftah72-spec/student-risk-predictor) — Student risk prediction with tested ML pipeline
+- [student-risk-predictor](https://github.com/marbdalftah72-spec/student-risk-predictor) — Student risk prediction with an ML pipeline
 - [opencv-document-scanner](https://github.com/marbdalftah72-spec/opencv-document-scanner) — OpenCV document scanner
 - [streamlit-casting-dashboard](https://github.com/marbdalftah72-spec/streamlit-casting-dashboard) — Streamlit dashboard for casting defect inspection
 - [fastapi-clinic-booking-api](https://github.com/marbdalftah72-spec/fastapi-clinic-booking-api) — FastAPI booking API with tests and docs
