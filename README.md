@@ -69,7 +69,7 @@ code is supposed to do.
 | Project | What it is | Verified in the repo |
 |---|---|---|
 | [**algorithms-encyclopedia-benchmark-lab**](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | Classic algorithms and data structures from scratch in pure Python (stdlib only): complexity proof notes, property tests vs brute-force oracles, benchmarks vs naive baselines | 21,613 lines, 8 modules, 323 tests |
-| [**arabic-ai-research-platform**](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | Arabic AI research platform with benchmarks, documentation and web UI | Runnable modules, examples and tests in the repo |
+| [**arabic-ai-research-platform**](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | Arabic AI research platform with benchmarks, documentation and web UI | Modules and examples in the repo |
 | [**ml-research-engineering-lab**](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | ML research engineering lab: framework code, examples and tests | Framework code in the repo |
 | [**data-analysis-platform**](https://github.com/marbdalftah72-spec/data-analysis-platform) | Data analysis platform: dataframe core, statistics engine, SQL executor | Core implementation in the repo |
 | [**AI-Search-Algorithms-Pathfinding**](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | BFS, DFS, uniform-cost, greedy best-first and A* behind one result interface, benchmarked on the AIMA Romania map and generated mazes | A* optimal on 30/30 mazes, 37% fewer nodes than UCS; 11 tests |
@@ -161,6 +161,6 @@ code is supposed to do.
 
 <div align="center">
 
-**Build it. Test it. Measure it.**
+**Build it. Measure it.**
 
 </div>
