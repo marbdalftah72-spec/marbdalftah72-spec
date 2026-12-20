@@ -2,7 +2,7 @@
 
 # Ammar Studio
 
-### AI Engineering · Egypt
+### AI Engineering Student · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision · Systems that actually run**
 
@@ -18,7 +18,7 @@
 
 ## About
 
-I am an Artificial Intelligence Engineer in Egypt. I build projects end to end:
+I am an Artificial Intelligence Engineering student in Egypt. I build projects end to end:
 the algorithm, the tests that prove it works, and the numbers that say whether it does.
 
 My work spans machine learning and reinforcement learning, classical AI search, computer
@@ -109,6 +109,27 @@ code is supposed to do.
 - [Analog-Electronics-Summing-Amplifier](https://github.com/marbdalftah72-spec/Analog-Electronics-Summing-Amplifier) — Dual-sign summing amplifier design and op-amp simulation
 - [Automatic-Sensor-Gate-Embedded-System](https://github.com/marbdalftah72-spec/Automatic-Sensor-Gate-Embedded-System) — Motion-detection gate control with sensor interface and motor actuation
 - [Enterprise-Network-Design-Cisco-Packet-Tracer](https://github.com/marbdalftah72-spec/Enterprise-Network-Design-Cisco-Packet-Tracer) — Enterprise network topology with OSPF/RIP, VLANs, STP, DHCP and NAT
+
+### New: Labs, Arabic AI & Full-Stack Systems
+
+- [algorithms-encyclopedia-benchmark-lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) — Algorithms encyclopedia with runnable modules, benchmarks and visualizers
+- [ml-research-engineering-lab](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) — ML research engineering lab: framework code, examples and tests
+- [data-analysis-platform](https://github.com/marbdalftah72-spec/data-analysis-platform) — Data analysis platform: dataframe core, statistics engine, SQL executor
+- [database-systems-engineering-lab](https://github.com/marbdalftah72-spec/database-systems-engineering-lab) — Database systems lab: storage, indexing, query execution, benchmarks
+- [arabic-ai-research-platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) — Arabic AI research platform with benchmarks, docs and web UI
+- [arabic-sentiment-transformers](https://github.com/marbdalftah72-spec/arabic-sentiment-transformers) — Arabic sentiment analysis with transformer-ready pipeline
+- [arabic-invoice-pipeline](https://github.com/marbdalftah72-spec/arabic-invoice-pipeline) — Arabic invoice processing pipeline with samples and tests
+- [lecture-qa-assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant) — Lecture Q&A assistant over course material
+- [local-ai-chat-client](https://github.com/marbdalftah72-spec/local-ai-chat-client) — Local AI chat client
+- [student-risk-predictor](https://github.com/marbdalftah72-spec/student-risk-predictor) — Student risk prediction with tested ML pipeline
+- [opencv-document-scanner](https://github.com/marbdalftah72-spec/opencv-document-scanner) — OpenCV document scanner
+- [streamlit-casting-dashboard](https://github.com/marbdalftah72-spec/streamlit-casting-dashboard) — Streamlit dashboard for casting defect inspection
+- [fastapi-clinic-booking-api](https://github.com/marbdalftah72-spec/fastapi-clinic-booking-api) — FastAPI booking API with tests and docs
+- [clinic-booking-system](https://github.com/marbdalftah72-spec/clinic-booking-system) — Booking system UI: calendar, dashboard and stats
+- [arabic-clinic-queue](https://github.com/marbdalftah72-spec/arabic-clinic-queue) — Arabic RTL queue management app
+- [react-booking-ui](https://github.com/marbdalftah72-spec/react-booking-ui) — React booking UI components with tests
+- [islamic-apps-collection](https://github.com/marbdalftah72-spec/islamic-apps-collection) — Arabic RTL Islamic apps collection (single-file web apps)
+- [gta-sa-reverse-engineering-kit](https://github.com/marbdalftah72-spec/gta-sa-reverse-engineering-kit) — File-format research tools and synthetic practice lab (no game assets)
 
 ## Connect
 
