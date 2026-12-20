@@ -1,64 +1,123 @@
 <div align="center">
 
-# Ammar Abdelfattah
+# Ammar Studio
 
-### AI Engineering student · machine learning, reinforcement learning, and systems that actually run
+### AI Engineering Student · Egypt
 
+**Machine learning · Reinforcement learning · Computer vision · Systems that actually run**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/)
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marbdalftah72-spec.github.io/portfolio/)
-[![Slide deck](https://img.shields.io/badge/Slide_Deck-8B5CF6?style=for-the-badge&logo=googleslides&logoColor=white)](https://marbdalftah72-spec.github.io/portfolio/presentation.html)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marbdalftah72@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-marbdalftah72--spec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marbdalftah72-spec)
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=marbdalftah72-spec&hide_border=true" alt="contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=marbdalftah72-spec&hide_border=true" alt="Contribution streak" />
 
 </div>
 
 ---
 
-I study Artificial Intelligence Engineering at the Faculty of Engineering, New Ismailia
-National University (NINU). I build things end to end: the algorithm, the tests that prove it
-works, and the numbers that say whether it does.
+## About
 
-The projects below are the ones where the code runs, the tests pass and the README quotes a
-result from an actual run — not a description of what the code is supposed to do.
+I am an Artificial Intelligence Engineering student in Egypt. I build projects end to end:
+the algorithm, the tests that prove it works, and the numbers that say whether it does.
 
-## Featured work
+My work spans machine learning and reinforcement learning, classical AI search, computer
+vision and image processing, statistical data analysis, C++ systems, embedded systems,
+computer architecture, and enterprise network design. The repositories below favour runnable
+code, reproducible notebooks, and results quoted from actual runs over descriptions of what
+code is supposed to do.
+
+## Skills
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+
+</div>
+
+| Area | What I work with |
+|---|---|
+| Languages | Python, C++17, SQL, Bash, HTML, CSS, JavaScript |
+| Machine learning | scikit-learn, NumPy, pandas, SciPy, matplotlib, seaborn |
+| Deep learning | PyTorch, torchvision, CNNs, BiLSTM, MobileNetV2 |
+| Reinforcement learning | Tabular Q-learning, DQN, PPO |
+| Computer vision | OpenCV, 2D FFT, spatial kernels, CLAHE, morphology |
+| Systems & hardware | OOP, file persistence, Logisim Evolution, Arduino, Cisco Packet Tracer |
+| Everyday tools | Git, Linux, Jupyter |
+
+## Featured Projects
 
 | Project | What it is | Verified in the repo |
 |---|---|---|
 | [**AI-Search-Algorithms-Pathfinding**](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | BFS, DFS, uniform-cost, greedy best-first and A* behind one result interface, benchmarked on the AIMA Romania map and generated mazes | A* optimal on 30/30 mazes, 37% fewer nodes than UCS; 11 tests |
-| [**inventory-optimization-rl**](https://github.com/marbdalftah72-spec/inventory-optimization-rl) | Inventory control solved with tabular Q-learning, a NumPy DQN and a NumPy PPO, against a hand-tuned base-stock baseline | Q-learning 631.4 mean reward vs 623.9 for the best hand-tuned policy, 100 episodes |
-| [**Advanced-Machine-Learning-Suite**](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) | Churn classification benchmark plus Q-learning and a DQN, in one executed notebook | ROC-AUC 0.9040 (gradient boosting); Q-learning 78.5% greedy success on slippery FrozenLake |
-| [**Statistical-Data-Analysis-Python**](https://github.com/marbdalftah72-spec/Statistical-Data-Analysis-Python) | Hypothesis testing and EDA on a 3333-customer churn dataset: Welch, Mann-Whitney, chi-square, bootstrap, Benjamini-Hochberg | Generated report in `results/`; 14 tests checked against known values |
+| [**inventory-optimization-rl**](https://github.com/marbdalftah72-spec/inventory-optimization-rl) | Inventory control with tabular Q-learning, a NumPy DQN and a NumPy PPO, against a hand-tuned base-stock baseline | Q-learning 631.4 mean reward vs 623.9 for the best hand-tuned policy, 100 episodes |
+| [**Advanced-Machine-Learning-Suite**](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) | Churn classification benchmark plus Q-learning and a DQN in one executed notebook | ROC-AUC 0.9040 (gradient boosting); Q-learning 78.5% greedy success on slippery FrozenLake |
+| [**Neural-Network**](https://github.com/marbdalftah72-spec/Neural-Network) | Cracked vs non-cracked surface classification with FFNN, BiLSTM, a custom CNN and MobileNetV2 | Deep-learning model comparison for structural health monitoring |
+| [**Statistical-Data-Analysis-Python**](https://github.com/marbdalftah72-spec/Statistical-Data-Analysis-Python) | Hypothesis testing and EDA on a 3,333-customer churn dataset: Welch, Mann-Whitney, chi-square, bootstrap, Benjamini-Hochberg | Generated report in `results/`; 14 tests checked against known values |
 | [**Supermarket-Management-System-CPP**](https://github.com/marbdalftah72-spec/Supermarket-Management-System-CPP) | C++17 point-of-sale: perishable markdowns, VAT, cart, inventory persistence, role-based access | 26 checks; a real session transcript in the README |
 | [**Pharmacy-Management-System-CPP**](https://github.com/marbdalftah72-spec/Pharmacy-Management-System-CPP) | C++17 dispensary: expiry-sorted batches dispensed first-expired-first-out, allergy screening, prescription rules | 29 checks; FIFO and allergy behaviour shown in a real transcript |
-| [**CogitoLearn**](https://github.com/marbdalftah72-spec/CogitoLearn) | NLP course project: a multimodal, evidence-grounded learning engine with hierarchical indexing, a pedagogical knowledge graph and a verification gate | Five decoupled domain services with shared Pydantic contracts |
-| [**ele261-workbench**](https://github.com/marbdalftah72-spec/ele261-workbench) | Image-processing course work package: dataset preparation and a unified evaluation protocol, with a live defect-detection demo | [Live demo](https://marbdalftah72-spec.github.io/ele261-workbench/) |
+| [**ele261-workbench**](https://github.com/marbdalftah72-spec/ele261-workbench) | Image-processing work package: dataset preparation, a unified evaluation protocol and a live defect-detection demo | [Live demo](https://marbdalftah72-spec.github.io/ele261-workbench/) |
 
-## Hardware and networks
+## All Repositories
 
-Coursework in the lower layers, where correctness is a waveform or a routing table rather
-than a metric:
+### AI, Machine Learning & Data
 
-| Project | What it is |
-|---|---|
-| [16-bit Basic Computer with Hardwired CPU](https://github.com/marbdalftah72-spec/16bit-Basic-Computer-Hardwired-CPU) | Mano-style 16-bit processor in Logisim Evolution: hardwired control unit, ALU, common bus, 1024-word memory |
-| [Enterprise Campus Network](https://github.com/marbdalftah72-spec/Enterprise-Network-Design-Cisco-Packet-Tracer) | Three-tier Cisco Packet Tracer design with OSPF, VLANs and NAT |
-| [Automatic Sensor Gate](https://github.com/marbdalftah72-spec/Automatic-Sensor-Gate-Embedded-System) | Arduino barrier gate: PIR and ultrasonic sensing, servo actuation, safety interlocks |
-| [Dual-Sign Summing Amplifier](https://github.com/marbdalftah72-spec/Analog-Electronics-Summing-Amplifier) | Op-amp circuit that sums positive and negative inputs without an extra inverting stage |
-| [Digital Image Processing](https://github.com/marbdalftah72-spec/CNN) · [Cracked-Surface Classification](https://github.com/marbdalftah72-spec/Neural-Network) | Course notebooks on spatial filtering, 2D FFT, morphology and CNN/BiLSTM/MobileNetV2 classification |
+- [Advanced-Machine-Learning-Suite](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) — Supervised churn benchmarking, tabular Q-learning and DQN
+- [AI-Search-Algorithms-Pathfinding](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) — Classical and heuristic AI search algorithms in Python
+- [CogitoLearn](https://github.com/marbdalftah72-spec/CogitoLearn) — Multimodal, evidence-grounded learning engine for university lectures
+- [House-Price-Prediction-ML](https://github.com/marbdalftah72-spec/House-Price-Prediction-ML) — Housing-price forecasting and exploratory data analysis
+- [inventory-optimization-rl](https://github.com/marbdalftah72-spec/inventory-optimization-rl) — Reinforcement learning for inventory control
+- [Neural-Network](https://github.com/marbdalftah72-spec/Neural-Network) — Cracked-surface classification with deep learning
+- [Statistical-Data-Analysis-Python](https://github.com/marbdalftah72-spec/Statistical-Data-Analysis-Python) — Statistical and exploratory data analysis with Python
 
-## Tools I work in
+### Computer Vision & Image Processing
 
-| Area | Tools |
-|---|---|
-| Languages | Python, C++17, SQL, Bash |
-| Machine learning | scikit-learn, NumPy, pandas, SciPy, matplotlib, seaborn |
-| Deep learning | PyTorch, torchvision |
-| Computer vision | OpenCV, classical image processing (2D FFT, spatial kernels, CLAHE, morphology) |
-| Hardware and networks | Logisim Evolution, Cisco Packet Tracer, Arduino |
-| Everyday | Git, Linux, Jupyter |
+- [CNN](https://github.com/marbdalftah72-spec/CNN) — Filtering, frequency-domain (2D FFT) and morphological analysis
+- [ele261-workbench](https://github.com/marbdalftah72-spec/ele261-workbench) — Image-processing workbench with a live defect-detection demo
+- [Image-Processing-Project](https://github.com/marbdalftah72-spec/Image-Processing-Project) — Image-processing project in Python
 
-## Elsewhere
+### Software Systems & Web
 
+- [marbdalftah72-spec](https://github.com/marbdalftah72-spec/marbdalftah72-spec) — This GitHub profile
+- [Pharmacy-Management-System-CPP](https://github.com/marbdalftah72-spec/Pharmacy-Management-System-CPP) — Modular C++ pharmacy management system
+- [portfolio](https://github.com/marbdalftah72-spec/portfolio) — Interactive AI and systems-engineering portfolio
+- [Supermarket-Management-System-CPP](https://github.com/marbdalftah72-spec/Supermarket-Management-System-CPP) — C++ supermarket management system with persistent file handling
+- [tiye-academy-demo](https://github.com/marbdalftah72-spec/tiye-academy-demo) — Course-booking demo
+
+### Hardware, Embedded & Networks
+
+- [16bit-Basic-Computer-Hardwired-CPU](https://github.com/marbdalftah72-spec/16bit-Basic-Computer-Hardwired-CPU) — Mano-style 16-bit processor with hardwired control unit in Logisim Evolution
+- [Analog-Electronics-Summing-Amplifier](https://github.com/marbdalftah72-spec/Analog-Electronics-Summing-Amplifier) — Dual-sign summing amplifier design and op-amp simulation
+- [Automatic-Sensor-Gate-Embedded-System](https://github.com/marbdalftah72-spec/Automatic-Sensor-Gate-Embedded-System) — Motion-detection gate control with sensor interface and motor actuation
+- [Enterprise-Network-Design-Cisco-Packet-Tracer](https://github.com/marbdalftah72-spec/Enterprise-Network-Design-Cisco-Packet-Tracer) — Enterprise network topology with OSPF/RIP, VLANs, STP, DHCP and NAT
+
+## Connect
+
+- LinkedIn: [Ammar Studio on LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
-- Email: [marbdalftah72@gmail.com](mailto:marbdalftah72@gmail.com)
+- GitHub: [@marbdalftah72-spec](https://github.com/marbdalftah72-spec)
+
+<div align="center">
+
+**Build it. Test it. Measure it.**
+
+</div>
