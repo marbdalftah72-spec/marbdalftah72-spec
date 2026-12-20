@@ -151,6 +151,7 @@ code is supposed to do.
 - [sahaba-300](https://github.com/marbdalftah72-spec/sahaba-300) — 300 illustrated Arabic infographic cards rendered programmatically with Pillow
 - [space-book-1000](https://github.com/marbdalftah72-spec/space-book-1000) — 1,000-page illustrated Arabic space-science book, every page rendered programmatically
 - [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) — Small teaching programming language: interpreter, bytecode compiler/VM and optimizer
+- [quran-musawwar](https://github.com/marbdalftah72-spec/quran-musawwar) — Illustrated Arabic Quran book project
 
 ## Connect
 
