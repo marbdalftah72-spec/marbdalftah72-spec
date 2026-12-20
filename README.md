@@ -2,7 +2,7 @@
 
 # Ammar Studio
 
-### AI Engineering Student · Egypt
+### AI Engineering · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision · Systems that actually run**
 
@@ -18,7 +18,7 @@
 
 ## About
 
-I am an Artificial Intelligence Engineering student in Egypt. I build projects end to end:
+I am an Artificial Intelligence Engineer in Egypt. I build projects end to end:
 the algorithm, the tests that prove it works, and the numbers that say whether it does.
 
 My work spans machine learning and reinforcement learning, classical AI search, computer
