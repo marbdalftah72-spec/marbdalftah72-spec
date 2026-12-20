@@ -1,12 +1,12 @@
 <div align="center">
 
-# Ammar Studio
+# Ammar Abdelfttah
 
 ### AI Engineer · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marbdalftah72-spec.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-marbdalftah72--spec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marbdalftah72-spec)
 
@@ -155,7 +155,7 @@ code is supposed to do.
 
 ## Connect
 
-- LinkedIn: [Ammar Studio on LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/)
+- LinkedIn: [Ammar Abdelfttah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 - GitHub: [@marbdalftah72-spec](https://github.com/marbdalftah72-spec)
 
