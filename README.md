@@ -2,7 +2,7 @@
 
 # Ammar Studio
 
-### AI Engineering Student · Egypt
+### AI Engineer · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision · Systems that actually run**
 
@@ -18,7 +18,7 @@
 
 ## About
 
-I am an Artificial Intelligence Engineering student in Egypt. I build projects end to end:
+I am an Artificial Intelligence Engineer based in Egypt. I build projects end to end:
 the algorithm, the tests that prove it works, and the numbers that say whether it does.
 
 My work spans machine learning and reinforcement learning, classical AI search, computer
@@ -68,6 +68,10 @@ code is supposed to do.
 
 | Project | What it is | Verified in the repo |
 |---|---|---|
+| [**algorithms-encyclopedia-benchmark-lab**](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | Classic algorithms and data structures from scratch in pure Python (stdlib only): complexity proof notes, property tests vs brute-force oracles, benchmarks vs naive baselines | 21,613 lines, 8 modules, 323 tests |
+| [**arabic-ai-research-platform**](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | Arabic AI research platform with benchmarks, documentation and web UI | Runnable modules, examples and tests in the repo |
+| [**ml-research-engineering-lab**](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | ML research engineering lab: framework code, examples and tests | Tested framework code in the repo |
+| [**data-analysis-platform**](https://github.com/marbdalftah72-spec/data-analysis-platform) | Data analysis platform: dataframe core, statistics engine, SQL executor | Runnable core with tests in the repo |
 | [**AI-Search-Algorithms-Pathfinding**](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | BFS, DFS, uniform-cost, greedy best-first and A* behind one result interface, benchmarked on the AIMA Romania map and generated mazes | A* optimal on 30/30 mazes, 37% fewer nodes than UCS; 11 tests |
 | [**inventory-optimization-rl**](https://github.com/marbdalftah72-spec/inventory-optimization-rl) | Inventory control with tabular Q-learning, a NumPy DQN and a NumPy PPO, against a hand-tuned base-stock baseline | Q-learning 631.4 mean reward vs 623.9 for the best hand-tuned policy, 100 episodes |
 | [**Advanced-Machine-Learning-Suite**](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) | Churn classification benchmark plus Q-learning and a DQN in one executed notebook | ROC-AUC 0.9040 (gradient boosting); Q-learning 78.5% greedy success on slippery FrozenLake |
@@ -83,7 +87,7 @@ code is supposed to do.
 
 - [Advanced-Machine-Learning-Suite](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) — Supervised churn benchmarking, tabular Q-learning and DQN
 - [AI-Search-Algorithms-Pathfinding](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) — Classical and heuristic AI search algorithms in Python
-- [CogitoLearn](https://github.com/marbdalftah72-spec/CogitoLearn) — Multimodal, evidence-grounded learning engine for university lectures
+- **CogitoLearn** — Multimodal, evidence-grounded learning engine for university lectures (private repository; [project post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7540352845741707264/))
 - [House-Price-Prediction-ML](https://github.com/marbdalftah72-spec/House-Price-Prediction-ML) — Housing-price forecasting and exploratory data analysis
 - [inventory-optimization-rl](https://github.com/marbdalftah72-spec/inventory-optimization-rl) — Reinforcement learning for inventory control
 - [Neural-Network](https://github.com/marbdalftah72-spec/Neural-Network) — Cracked-surface classification with deep learning
@@ -130,6 +134,23 @@ code is supposed to do.
 - [react-booking-ui](https://github.com/marbdalftah72-spec/react-booking-ui) — React booking UI components with tests
 - [islamic-apps-collection](https://github.com/marbdalftah72-spec/islamic-apps-collection) — Arabic RTL Islamic apps collection (single-file web apps)
 - [gta-sa-reverse-engineering-kit](https://github.com/marbdalftah72-spec/gta-sa-reverse-engineering-kit) — File-format research tools and synthetic practice lab (no game assets)
+
+### More Systems, Computer Vision & Arabic Publishing
+
+- [arabic-ai-support-platform](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) — Arabic AI customer-support platform in pure Python: TF-IDF retrieval, cited answers, human-escalation rules, RTL dashboard
+- [arabic-clinic-operations-platform](https://github.com/marbdalftah72-spec/arabic-clinic-operations-platform) — Arabic RTL multi-clinic operations platform: conflict-checked appointments, live queue, billing, inventory audit trail
+- [arabic-document-intelligence-platform](https://github.com/marbdalftah72-spec/arabic-document-intelligence-platform) — Arabic document intelligence: OCR text to validated fields, human review queue, SQLite audit trail
+- [warehouse-intelligence-platform](https://github.com/marbdalftah72-spec/warehouse-intelligence-platform) — Warehouse decision platform: forecasting with backtesting, EOQ/safety-stock optimization, Q-learning replenishment
+- [industrial-visual-inspection-platform](https://github.com/marbdalftah72-spec/industrial-visual-inspection-platform) — Visual quality-inspection platform: defect heatmaps, PASS/REVIEW/FAIL verdicts, yield analytics, EN/AR dashboard
+- [ele261-patchcore-casting](https://github.com/marbdalftah72-spec/ele261-patchcore-casting) — PatchCore anomaly detection for industrial visual inspection on MVTec AD metal_nut
+- [cifar10-cnn-classifier](https://github.com/marbdalftah72-spec/cifar10-cnn-classifier) — CIFAR-10 CNN classification in a fully executed notebook with per-class metrics
+- [kddcup99-anomaly-detection](https://github.com/marbdalftah72-spec/kddcup99-anomaly-detection) — Network intrusion anomaly detection on KDD Cup 99: Isolation Forest vs One-Class SVM vs LOF
+- [ele265-glove-embeddings](https://github.com/marbdalftah72-spec/ele265-glove-embeddings) — GloVe word embeddings explained visually: co-occurrence, weighting and vector-space visualizations
+- [quick-replies-extension](https://github.com/marbdalftah72-spec/quick-replies-extension) — Chrome extension (Manifest V3) for ready-made replies with categories, search and variables
+- [rijal-al-isnad](https://github.com/marbdalftah72-spec/rijal-al-isnad) — 16,968-page Arabic mind-map book of 8,484 hadith narrators, rendered programmatically to PDF
+- [sahaba-300](https://github.com/marbdalftah72-spec/sahaba-300) — 300 illustrated Arabic infographic cards rendered programmatically with Pillow
+- [space-book-1000](https://github.com/marbdalftah72-spec/space-book-1000) — 1,000-page illustrated Arabic space-science book, every page rendered programmatically
+- [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) — Small teaching programming language: interpreter, bytecode compiler/VM and optimizer
 
 ## Connect
 
