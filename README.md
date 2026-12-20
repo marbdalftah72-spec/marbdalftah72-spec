@@ -2,7 +2,7 @@
 
 # Ammar Abdelfttah
 
-### AI Engineer · Egypt at Ammar Studio
+### AI Engineer at Ammar Studio · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision**
 
