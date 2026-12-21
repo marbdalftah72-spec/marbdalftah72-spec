@@ -164,3 +164,26 @@ code is supposed to do.
 **Build it. Measure it.**
 
 </div>
+
+
+---
+
+## 📊 GitHub at a Glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=marbdalftah72-spec&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marbdalftah72-spec&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=marbdalftah72-spec&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=marbdalftah72-spec&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
+
+</div>
+
+### 🌟 Featured Focus Areas
+
+| 🤖 Arabic AI & NLP | 📊 Data & ML Systems | 🌐 Full-Stack Products |
+|:---:|:---:|:---:|
+| Transformers · RAG · OCR | Forecasting · Anomaly Detection | FastAPI · React · PostgreSQL |
+| Arabic-first interfaces | Reproducible experiments | Tested, documented, deployable |
