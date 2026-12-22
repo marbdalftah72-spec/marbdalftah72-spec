@@ -198,3 +198,25 @@ code is supposed to do.
 ![GitHub Profile repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=marbdalftah72-spec&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+
+---
+
+## How to Explore This Profile
+
+- **Start with the featured projects** above for documented code, tests, and measured results quoted from each repository.
+- **Arabic AI and NLP:** Arabic-first interfaces, retrieval, OCR-to-fields pipelines, and sentiment analysis.
+- **Data and ML systems:** forecasting with backtesting, anomaly detection, and reinforcement-learning policies compared against baselines.
+- **Computer vision:** defect inspection, document scanning, and image-processing work with reproducible notebooks.
+- **Full-stack systems:** FastAPI and React booking and clinic workflows with tests and documentation.
+
+## Working Principles
+
+- Results are reported from the repository itself: metrics, tests, and transcripts rather than unsupported claims.
+- Notebooks and scripts are kept reproducible, with the method and the numbers shown together.
+- Each project README explains what was built, how it was evaluated, and how to run it.
+
+## Contact
+
+- LinkedIn: [Ammar Abdelfttah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
