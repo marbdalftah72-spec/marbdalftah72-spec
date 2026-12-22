@@ -125,7 +125,7 @@ code is supposed to do.
 - [arabic-invoice-pipeline](https://github.com/marbdalftah72-spec/arabic-invoice-pipeline) — Arabic invoice processing pipeline with samples and tests
 - [lecture-qa-assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant) — Lecture Q&A assistant over course material
 - [local-ai-chat-client](https://github.com/marbdalftah72-spec/local-ai-chat-client) — Local AI chat client
-- [student-risk-predictor](https://github.com/marbdalftah72-spec/student-risk-predictor) — Student risk prediction with an ML pipeline
+- [student-risk-predictor](https://github.com/marbdalftah72-spec/student-risk-predictor) — Academic risk prediction with an ML pipeline
 - [opencv-document-scanner](https://github.com/marbdalftah72-spec/opencv-document-scanner) — OpenCV document scanner
 - [streamlit-casting-dashboard](https://github.com/marbdalftah72-spec/streamlit-casting-dashboard) — Streamlit dashboard for casting defect inspection
 - [fastapi-clinic-booking-api](https://github.com/marbdalftah72-spec/fastapi-clinic-booking-api) — FastAPI booking API with tests and docs
@@ -150,7 +150,7 @@ code is supposed to do.
 - [rijal-al-isnad](https://github.com/marbdalftah72-spec/rijal-al-isnad) — 16,968-page Arabic mind-map book of 8,484 hadith narrators, rendered programmatically to PDF
 - [sahaba-300](https://github.com/marbdalftah72-spec/sahaba-300) — 300 illustrated Arabic infographic cards rendered programmatically with Pillow
 - [space-book-1000](https://github.com/marbdalftah72-spec/space-book-1000) — 1,000-page illustrated Arabic space-science book, every page rendered programmatically
-- [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) — Small teaching programming language: interpreter, bytecode compiler/VM and optimizer
+- [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) — Compiler and interpreter lab in Python: lexer, parser, bytecode VM and optimizer exercises
 - [quran-musawwar](https://github.com/marbdalftah72-spec/quran-musawwar) — Illustrated Arabic Quran book project
 
 ## Connect
