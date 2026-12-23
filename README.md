@@ -264,3 +264,13 @@ code is supposed to do.
 <img src="https://ghchart.rshah.org/marbdalftah72-spec" alt="Contribution activity chart for marbdalftah72-spec" width="95%" />
 
 </div>
+
+---
+
+## Notes
+
+[![Notes](https://img.shields.io/badge/Notes-Mental_Models-06B6D4?style=for-the-badge&logo=markdown&logoColor=white)](notes/mental-models.md)
+
+How I think about problems before I reach for a framework — short notes grounded in the projects above, each stating what I expected, what actually happened, and the model I kept:
+
+- [Mental models I use when building AI systems](notes/mental-models.md) — honest evaluation splits, RAG as three contracts, data integrity at scale, tests as a runnable specification, and explaining the problem before the tool.
