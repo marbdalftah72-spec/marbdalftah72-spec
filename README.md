@@ -115,6 +115,29 @@ code is supposed to do.
 | [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://github.com/marbdalftah72-spec/ele261-workbench) | [ELE 261 Workbench](https://github.com/marbdalftah72-spec/ele261-workbench) | [Repository](https://github.com/marbdalftah72-spec/ele261-workbench) · [Live demo](https://marbdalftah72-spec.github.io/ele261-workbench/) |
 
 
+## CogitoLearn — Multimodal Learning Engine
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+CogitoLearn is a team project: a multimodal, evidence-grounded learning engine for
+university lectures, built as six Python services behind a single gateway (FastAPI,
+Pydantic v2). Lecture material is ingested from text, PDF, DOCX, slides, audio and
+video, indexed for retrieval, and questions are answered with cited sources — or
+refused when the answer is outside the lecture material.
+
+Verified in the project repository (private):
+
+- End-to-end paths measured on a clean clone: text/PDF/DOCX/slides/audio/video
+  ingestion, then retrieval answers returned with `verified=true` and source ids.
+- Arabic lecture audio transcribed and answered in Arabic, with an out-of-lecture
+  question refused in Arabic; Arabic transcription WER was 0.42 with the `tiny`
+  Whisper model on a 2 GB device (larger models need more memory).
+- Test suite: 202 passing, 0 failing (`pytest tests services`, excluding the
+  ingestion service that needs its heavy dependencies installed to collect).
+- Offline mode is explicit: without an LLM key the health endpoint reports
+  `llm_mode: offline` and answers fall back to extractive, lexical retrieval.
+
 ## All Repositories
 
 ### AI, Machine Learning & Data
