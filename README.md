@@ -70,6 +70,16 @@ code is supposed to do.
 
 </div>
 
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python logo" title="Python" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://isocpp.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ logo" title="C++" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL (MySQL) logo" title="SQL (MySQL)" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash logo" title="Bash" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.w3.org/html/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 logo" title="HTML5" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.w3.org/Style/CSS/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 logo" title="CSS3" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo" title="JavaScript" width="40" height="40" /></a>
+</p>
+
 | Area | What I work with |
 |---|---|
 | Languages | Python, C++17, SQL, Bash, HTML, CSS, JavaScript |
