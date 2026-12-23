@@ -240,7 +240,7 @@ Verified in the project repository (private):
 
 ### 🌟 Featured Focus Areas
 
-| 🤖 Arabic AI & NLP | 📊 Data & ML Systems | 🌐 Full-Stack Products |
+| 🤖 Language Models & RAG | 📊 Data & ML Systems | 🌐 Full-Stack Products |
 |:---:|:---:|:---:|
 | Transformers · RAG · OCR | Forecasting · Anomaly Detection | FastAPI · React · PostgreSQL |
 | Arabic-first interfaces | Reproducible experiments | Tested, documented, deployable |
@@ -262,7 +262,7 @@ Verified in the project repository (private):
 ## How to Explore This Profile
 
 - **Start with the featured projects** above for documented code, tests, and measured results quoted from each repository.
-- **Arabic AI and NLP:** Arabic-first interfaces, retrieval, OCR-to-fields pipelines, and sentiment analysis.
+- **Language models and RAG:** Arabic-first interfaces, retrieval, OCR-to-fields pipelines, and sentiment analysis.
 - **Data and ML systems:** forecasting with backtesting, anomaly detection, and reinforcement-learning policies compared against baselines.
 - **Computer vision:** defect inspection, document scanning, and image-processing work with reproducible notebooks.
 - **Full-stack systems:** FastAPI and React booking and clinic workflows with tests and documentation.
