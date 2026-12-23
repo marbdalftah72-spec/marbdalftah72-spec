@@ -254,3 +254,13 @@ code is supposed to do.
 
 - LinkedIn: [Ammar Abdelfttah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/marbdalftah72-spec" alt="Contribution activity chart for marbdalftah72-spec" width="95%" />
+
+</div>
