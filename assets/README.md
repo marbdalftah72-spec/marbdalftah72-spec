@@ -38,7 +38,7 @@ One SVG per featured project, referenced from the profile README table at 28×28
 Reference any asset by its raw URL, for example:
 
 ```markdown
-<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfttah — AI Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfattah — AI Engineer" width="100%" />
 ```
 
 To use the social preview on GitHub: export `social-preview.svg` to a 1280×640 PNG
