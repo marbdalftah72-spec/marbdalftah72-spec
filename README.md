@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfttah — AI Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfattah — AI Engineer" width="100%" />
 
 <a href="https://github.com/marbdalftah72-spec">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=06B6D4&center=true&vCenter=true&width=820&lines=I+build+AI+systems+end+to+end+%E2%80%94+model%2C+evaluation%2C+interface;CogitoLearn%3A+multimodal+avatar+%2B+evidence-grounded+RAG+for+lectures;Computer+vision%3A+7%2C348+casting+images%2C+measured+model+comparison;Arabic+AI%3A+16-module+platform%2C+718+tests;Every+number+on+this+profile+is+quoted+from+its+repository" alt="What I build" />
@@ -16,13 +16,13 @@
 
 <div align="center">
 
-# Ammar Abdelfttah
+# Ammar Abdelfattah
 
 ### AI Engineer · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marbdalftah72-spec.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-marbdalftah72--spec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marbdalftah72-spec)
 
@@ -52,7 +52,7 @@ code is supposed to do.
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -190,7 +190,7 @@ Verified in the project repository (private):
 - [arabic-clinic-queue](https://github.com/marbdalftah72-spec/arabic-clinic-queue) — Arabic RTL queue management app
 - [react-booking-ui](https://github.com/marbdalftah72-spec/react-booking-ui) — React booking UI components with tests
 - [islamic-apps-collection](https://github.com/marbdalftah72-spec/islamic-apps-collection) — Arabic RTL Islamic apps collection (single-file web apps)
-- [gta-sa-reverse-engineering-kit](https://github.com/marbdalftah72-spec/gta-sa-reverse-engineering-kit) — File-format research tools and synthetic practice lab (no game assets)
+
 
 ### More Systems, Computer Vision & Arabic Publishing
 
@@ -212,7 +212,7 @@ Verified in the project repository (private):
 
 ## Connect
 
-- LinkedIn: [Ammar Abdelfttah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- LinkedIn: [Ammar Abdelfattah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 - GitHub: [@marbdalftah72-spec](https://github.com/marbdalftah72-spec)
 
@@ -234,7 +234,7 @@ Verified in the project repository (private):
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=marbdalftah72-spec&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=marbdalftah72-spec&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
+
 
 </div>
 
@@ -275,7 +275,7 @@ Verified in the project repository (private):
 
 ## Contact
 
-- LinkedIn: [Ammar Abdelfttah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- LinkedIn: [Ammar Abdelfattah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 
 ---
