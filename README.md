@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfttah — AI Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfattah — AI Engineer" width="100%" />
 
 <a href="https://github.com/marbdalftah72-spec">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=06B6D4&center=true&vCenter=true&width=820&lines=I+build+AI+systems+end+to+end+%E2%80%94+model%2C+evaluation%2C+interface;CogitoLearn%3A+multimodal+avatar+%2B+evidence-grounded+RAG+for+lectures;Computer+vision%3A+7%2C348+casting+images%2C+measured+model+comparison;Arabic+AI%3A+16-module+platform%2C+718+tests;Every+number+on+this+profile+is+quoted+from+its+repository" alt="What I build" />
@@ -16,7 +16,7 @@
 
 <div align="center">
 
-# Ammar Abdelfttah
+# Ammar Abdelfattah
 
 ### AI Engineer · Egypt
 
@@ -209,7 +209,7 @@ Verified in the project repository (private):
 
 ## Connect
 
-- LinkedIn: [Ammar Abdelfttah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- LinkedIn: [Ammar Abdelfattah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 - GitHub: [@marbdalftah72-spec](https://github.com/marbdalftah72-spec)
 
@@ -271,7 +271,7 @@ Verified in the project repository (private):
 
 ## Contact
 
-- LinkedIn: [Ammar Abdelfttah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- LinkedIn: [Ammar Abdelfattah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 
 ---
