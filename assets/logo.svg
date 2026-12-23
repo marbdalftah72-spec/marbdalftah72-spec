@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Profile logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F2027"/>
+      <stop offset="0.55" stop-color="#203A43"/>
+      <stop offset="1" stop-color="#2C5364"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#06B6D4" stroke-width="6"/>
+  <!-- A monogram drawn as connected nodes: measured, evidence-led work -->
+  <path d="M256 108 L392 404 L322 404 L256 252 L190 404 L120 404 Z" fill="url(#mark)"/>
+  <rect x="196" y="318" width="120" height="34" rx="17" fill="#0F2027"/>
+  <circle cx="256" cy="108" r="22" fill="#FFFFFF"/>
+  <circle cx="120" cy="404" r="20" fill="#06B6D4"/>
+  <circle cx="392" cy="404" r="20" fill="#34D399"/>
+  <path d="M256 108 L150 300 M256 108 L362 300" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+</svg>
