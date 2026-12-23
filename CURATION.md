@@ -1,12 +1,12 @@
 # Curated index
 
-> Projects by Ammar Abdelfttah that I recommend reading, organised by category.
+> Projects by Ammar Abdelfattah that I recommend reading, organised by category.
 > One line each: what it is, and the proof that is in the repository.
 
 ## Contents
 
 - [Computer vision](#computer-vision)
-- [NLP and Arabic AI](#nlp-and-arabic-ai)
+- [Language models and AI](#language-models-and-ai)
 - [Machine learning and reinforcement learning](#machine-learning-and-reinforcement-learning)
 - [Platforms and systems](#platforms-and-systems)
 - [Inclusion rules](#inclusion-rules)
@@ -15,7 +15,7 @@
 
 - [image-generation-pipeline](https://github.com/marbdalftah72-spec/image-generation-pipeline) - Deterministic procedural image-generation pipeline in pure Python: prompt parsing, seeded scene planning, SVG/PPM rendering, job queue, catalogue reporting.
 
-## NLP and Arabic AI
+## Language models and AI
 
 - [chatbot-dialogue-platform](https://github.com/marbdalftah72-spec/chatbot-dialogue-platform) - Dependency-free chatbot/dialogue platform in pure Python: NLU pipeline, Naive Bayes intent classification, slot filling, dialogue state machine, sessions, analytics, CLI and API facade.
 - [arabic-rtl-design-system](https://github.com/marbdalftah72-spec/arabic-rtl-design-system) - Arabic-first RTL design system: tokens, themes, components, CSS and HTML generation, forms, accessibility audits.
