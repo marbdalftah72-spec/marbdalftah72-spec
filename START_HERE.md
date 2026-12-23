@@ -1,6 +1,6 @@
 # Start Here
 
-AI Engineer in Egypt. Machine learning, computer vision, Arabic NLP/RAG, and software systems.
+AI Engineer in Egypt. Machine learning, computer vision, reinforcement learning, and software systems.
 
 The work is the proof: each repository below states what was built, how it was measured, and how to run it. Numbers are quoted from the repositories themselves, with their scope.
 
@@ -11,7 +11,7 @@ The work is the proof: each repository below states what was built, how it was m
 - [ele261-workbench](https://github.com/marbdalftah72-spec/ele261-workbench) — casting defect inspection: 7,348 images; Custom CNN 76.36%; MobileNetV2 715/715 on that test split.
 - [Neural-Network](https://github.com/marbdalftah72-spec/Neural-Network) — cracked vs non-cracked surface classification: FFNN, BiLSTM, custom CNN, MobileNetV2 compared.
 
-### Arabic AI and RAG
+### Language models and RAG
 
 - [arabic-ai-research-platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) — Arabic AI research platform: 16 modules, 718 tests.
 - CogitoLearn — multimodal, evidence-grounded learning engine for university lectures (avatar + RAG; private repository).
