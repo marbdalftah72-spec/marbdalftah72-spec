@@ -1,0 +1,18 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ammar Abdelfttah — AI Engineer. Machine Learning, Computer Vision, Arabic NLP and RAG.">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="50%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#2C5364"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <path d="M0 470 Q 320 545 640 495 T 1280 520 L 1280 640 L 0 640 Z" fill="#06B6D4" opacity="0.16"/>
+  <path d="M0 530 Q 320 590 640 550 T 1280 575 L 1280 640 L 0 640 Z" fill="#06B6D4" opacity="0.20"/>
+  <circle cx="640" cy="150" r="54" fill="none" stroke="#06B6D4" stroke-width="4"/>
+  <text x="640" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">A</text>
+  <text x="640" y="300" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#FFFFFF">Ammar Abdelfttah</text>
+  <text x="640" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#06B6D4">AI Engineer</text>
+  <text x="640" y="424" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#E6F6FA">Machine Learning · Computer Vision · Arabic NLP &amp; RAG</text>
+  <text x="640" y="486" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#BFE9F2">8,484 narrators · 16,968 pages — 16 modules · 718 tests — 7,348 casting images</text>
+</svg>
