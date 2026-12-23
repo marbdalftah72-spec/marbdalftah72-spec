@@ -1,7 +1,7 @@
-# Reading Path — AI, Computer Vision, and Language Models, Step by Step
+# Reading Path — AI, Computer Vision, and NLP, Step by Step
 
 This index orders my public repositories as a progression: classical ML
-foundations first, then deep learning and computer vision, then Language Models
+foundations first, then deep learning and computer vision, then NLP
 and retrieval-augmented systems, and finally large documented data projects.
 Each row gives the one place to start (quick access) and where the full
 code and supplementary material live. Results are quoted from the
@@ -14,7 +14,7 @@ repositories themselves, with their scope.
 | 1. Classical ML and statistics | [Statistical-Data-Analysis-Python](https://github.com/marbdalftah72-spec/Statistical-Data-Analysis-Python) | [Advanced-Machine-Learning-Suite](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) |
 | 2. Search and reinforcement learning | [AI-Search-Algorithms-Pathfinding](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | [inventory-optimization-rl](https://github.com/marbdalftah72-spec/inventory-optimization-rl) |
 | 3. Computer vision | [ele261-workbench](https://github.com/marbdalftah72-spec/ele261-workbench) | [Neural-Network](https://github.com/marbdalftah72-spec/Neural-Network), [CNN](https://github.com/marbdalftah72-spec/CNN) |
-| 4. Language Models and RAG | [arabic-ai-research-platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [lecture-qa-assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant), [arabic-ai-support-platform](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) |
+| 4. NLP and RAG | [arabic-ai-research-platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [lecture-qa-assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant), [arabic-ai-support-platform](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) |
 | 5. Collections and labs | [algorithms-encyclopedia-benchmark-lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | [ml-research-engineering-lab](https://github.com/marbdalftah72-spec/ml-research-engineering-lab), [data-analysis-platform](https://github.com/marbdalftah72-spec/data-analysis-platform) |
 | 6. Large documented data project | [rijal-al-isnad](https://github.com/marbdalftah72-spec/rijal-al-isnad) | 8,484 narrators rendered as a 16,968-page Arabic mind-map book |
 | 7. Small readable tool | [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) | Educational compiler/interpreter lab: lexer, parser, bytecode VM, optimizer exercises |
@@ -54,5 +54,5 @@ tracked as issues so the accuracy record stays auditable.
 
 ## Citation
 
-> Ammar. *Reading Path — AI, Computer Vision, and Language Models, Step by Step*.
+> Ammar. *Reading Path — AI, Computer Vision, and NLP, Step by Step*.
 > GitHub, 2026. https://github.com/marbdalftah72-spec/marbdalftah72-spec/blob/main/READING_PATH.md

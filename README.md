@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfattah — AI Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/marbdalftah72-spec/marbdalftah72-spec/main/assets/hero.svg" alt="Ammar Abdelfttah — AI Engineer" width="100%" />
 
 <a href="https://github.com/marbdalftah72-spec">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=06B6D4&center=true&vCenter=true&width=820&lines=I+build+AI+systems+end+to+end+%E2%80%94+model%2C+evaluation%2C+interface;CogitoLearn%3A+multimodal+avatar+%2B+evidence-grounded+RAG+for+lectures;Computer+vision%3A+7%2C348+casting+images%2C+measured+model+comparison;Arabic+AI%3A+16-module+platform%2C+718+tests;Every+number+on+this+profile+is+quoted+from+its+repository" alt="What I build" />
@@ -16,12 +16,11 @@
 
 <div align="center">
 
-# Ammar Abdelfattah
+# Ammar Abdelfttah
 
 ### AI Engineer · Egypt
 
 **Machine learning · Reinforcement learning · Computer vision**
-
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marbdalftah72-spec.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-marbdalftah72--spec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marbdalftah72-spec)
@@ -52,7 +51,6 @@ code is supposed to do.
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -102,7 +100,7 @@ code is supposed to do.
 | Icon | Project | Quick link |
 |:---:|---|---|
 | [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | [Algorithms Encyclopedia Benchmark Lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | [Repository](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) |
-| [![Python](https://img.shields.io/badge/Arabic_NLP-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [Arabic AI Research Platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [Repository](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) |
+| [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [Arabic AI Research Platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [Repository](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) |
 | [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | [ML Research Engineering Lab](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | [Repository](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) |
 | [![Python](https://img.shields.io/badge/Data_Analysis-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/marbdalftah72-spec/data-analysis-platform) | [Data Analysis Platform](https://github.com/marbdalftah72-spec/data-analysis-platform) | [Repository](https://github.com/marbdalftah72-spec/data-analysis-platform) |
 | [![Python](https://img.shields.io/badge/AI_Search-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | [AI Search Algorithms & Pathfinding](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) | [Repository](https://github.com/marbdalftah72-spec/AI-Search-Algorithms-Pathfinding) |
@@ -191,7 +189,6 @@ Verified in the project repository (private):
 - [react-booking-ui](https://github.com/marbdalftah72-spec/react-booking-ui) — React booking UI components with tests
 - [islamic-apps-collection](https://github.com/marbdalftah72-spec/islamic-apps-collection) — Arabic RTL Islamic apps collection (single-file web apps)
 
-
 ### More Systems, Computer Vision & Arabic Publishing
 
 - [arabic-ai-support-platform](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) — Arabic AI customer-support platform in pure Python: TF-IDF retrieval, cited answers, human-escalation rules, RTL dashboard
@@ -212,7 +209,7 @@ Verified in the project repository (private):
 
 ## Connect
 
-- LinkedIn: [Ammar Abdelfattah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- LinkedIn: [Ammar Abdelfttah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 - GitHub: [@marbdalftah72-spec](https://github.com/marbdalftah72-spec)
 
@@ -235,15 +232,14 @@ Verified in the project repository (private):
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=marbdalftah72-spec&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
 
 
-
 </div>
 
 ### 🌟 Featured Focus Areas
 
-| 🤖 Language Models & RAG | 📊 Data & ML Systems | 🌐 Full-Stack Products |
+| 🤖 AI & RAG | 📊 Data & ML Systems | 🌐 Full-Stack Products |
 |:---:|:---:|:---:|
 | Transformers · RAG · OCR | Forecasting · Anomaly Detection | FastAPI · React · PostgreSQL |
-| Arabic-first interfaces | Reproducible experiments | Tested, documented, deployable |
+| Evidence-grounded retrieval | Reproducible experiments | Tested, documented, deployable |
 
 
 ---
@@ -262,7 +258,7 @@ Verified in the project repository (private):
 ## How to Explore This Profile
 
 - **Start with the featured projects** above for documented code, tests, and measured results quoted from each repository.
-- **Language models and RAG:** Arabic-first interfaces, retrieval, OCR-to-fields pipelines, and sentiment analysis.
+- **NLP and RAG:** retrieval, OCR-to-fields pipelines, and sentiment analysis.
 - **Data and ML systems:** forecasting with backtesting, anomaly detection, and reinforcement-learning policies compared against baselines.
 - **Computer vision:** defect inspection, document scanning, and image-processing work with reproducible notebooks.
 - **Full-stack systems:** FastAPI and React booking and clinic workflows with tests and documentation.
@@ -275,7 +271,7 @@ Verified in the project repository (private):
 
 ## Contact
 
-- LinkedIn: [Ammar Abdelfattah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+- LinkedIn: [Ammar Abdelfttah](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
 - Portfolio: [marbdalftah72-spec.github.io/portfolio](https://marbdalftah72-spec.github.io/portfolio/)
 
 ---
@@ -307,4 +303,3 @@ How I think about problems before I reach for a framework — short notes ground
 The portfolio site linked above also ships as a slide deck, for a quick visual pass over the featured work:
 
 - [Presentation deck](https://marbdalftah72-spec.github.io/portfolio/presentation.html) — the portfolio as a 6-slide deck (1920×1080).
-- [PDF deck](https://marbdalftah72-spec.github.io/portfolio/Ammar_Portfolio_LinkedIn.pdf) — the same deck exported as a PDF.

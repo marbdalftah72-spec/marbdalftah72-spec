@@ -1,12 +1,12 @@
 # Curated index
 
-> Projects by Ammar Abdelfattah that I recommend reading, organised by category.
+> Projects by Ammar Abdelfttah that I recommend reading, organised by category.
 > One line each: what it is, and the proof that is in the repository.
 
 ## Contents
 
 - [Computer vision](#computer-vision)
-- [Language models and AI](#language-models-and-ai)
+- [NLP and RAG](#nlp-and-rag)
 - [Machine learning and reinforcement learning](#machine-learning-and-reinforcement-learning)
 - [Platforms and systems](#platforms-and-systems)
 - [Inclusion rules](#inclusion-rules)
@@ -15,10 +15,10 @@
 
 - [image-generation-pipeline](https://github.com/marbdalftah72-spec/image-generation-pipeline) - Deterministic procedural image-generation pipeline in pure Python: prompt parsing, seeded scene planning, SVG/PPM rendering, job queue, catalogue reporting.
 
-## Language models and AI
+## NLP and RAG
 
 - [chatbot-dialogue-platform](https://github.com/marbdalftah72-spec/chatbot-dialogue-platform) - Dependency-free chatbot/dialogue platform in pure Python: NLU pipeline, Naive Bayes intent classification, slot filling, dialogue state machine, sessions, analytics, CLI and API facade.
-- [arabic-rtl-design-system](https://github.com/marbdalftah72-spec/arabic-rtl-design-system) - Arabic-first RTL design system: tokens, themes, components, CSS and HTML generation, forms, accessibility audits.
+- [arabic-rtl-design-system](https://github.com/marbdalftah72-spec/arabic-rtl-design-system) - RTL design system: tokens, themes, components, CSS and HTML generation, forms, accessibility audits.
 - [speech-recognition-toolkit](https://github.com/marbdalftah72-spec/speech-recognition-toolkit) - Python toolkit for speech-recognition pipelines using only the standard library: features, VAD, decoding, evaluation, diarization.
 - [search-engine-platform](https://github.com/marbdalftah72-spec/search-engine-platform) - Dependency-free miniature search engine in pure Python: inverted index, BM25/TF-IDF ranking, query language, fuzzy matching, autocomplete, faceting, CLI and API handler.
 
