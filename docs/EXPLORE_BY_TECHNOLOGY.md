@@ -21,4 +21,4 @@ A logo-first index into the strongest public repositories on this profile. Every
 | ![C++](https://img.shields.io/badge/-C%2B%2B17-00599C?style=flat&logo=cplusplus&logoColor=white) Systems | [Supermarket-Management-System-CPP](https://github.com/marbdalftah72-spec/Supermarket-Management-System-CPP) | Session transcript, persistence and automated checks |
 | ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white) Data systems | [data-analysis-platform](https://github.com/marbdalftah72-spec/data-analysis-platform) | Dataframe core, statistics engine and SQL executor |
 | ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) Full index | [All repositories](https://github.com/marbdalftah72-spec?tab=repositories) | Descriptions and topics on every public repository |
-| ![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white) Professional profile | [Ammar Abdelfttah on LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) | Project posts and professional summary |
+
