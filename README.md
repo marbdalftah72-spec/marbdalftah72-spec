@@ -1,5 +1,21 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Ammar%20Abdelfttah&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20%C2%B7%20Computer%20Vision%20%C2%B7%20Arabic%20NLP%20%26%20RAG&descAlignY=58&descSize=17" alt="Ammar Abdelfttah — AI Engineer" width="100%" />
+
+<a href="https://github.com/marbdalftah72-spec">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=700&color=06B6D4&center=true&vCenter=true&width=820&lines=I+build+AI+systems+end+to+end+%E2%80%94+model%2C+evaluation%2C+interface;CogitoLearn%3A+multimodal+avatar+%2B+evidence-grounded+RAG+for+lectures;Computer+vision%3A+7%2C348+casting+images%2C+measured+model+comparison;Arabic+AI%3A+16-module+platform%2C+718+tests;Every+number+on+this+profile+is+quoted+from+its+repository" alt="What I build" />
+</a>
+
+| 8,484 narrators · 16,968 pages | 16 modules · 718 tests | 7,348 images · measured CV |
+|:---:|:---:|:---:|
+| Rijal al-Isnad mind-map book, built and merged programmatically | Arabic AI research platform | ELE 261 casting inspection: Custom CNN 76.36%, MobileNetV2 715/715 on that test split |
+
+**Start here:** [Live Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [Featured Projects](#featured-projects)
+
+</div>
+
+<div align="center">
+
 # Ammar Abdelfttah
 
 ### AI Engineer · Egypt
