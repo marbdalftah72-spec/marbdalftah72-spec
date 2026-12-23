@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Profile logo</title>
+  <desc id="desc">Neural network nodes forming an upward path on a dark teal rounded tile.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F2027"/>
+      <stop offset="0.55" stop-color="#203A43"/>
+      <stop offset="1" stop-color="#2C5364"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#bg)"/>
+  <g stroke="url(#line)" stroke-width="22" stroke-linecap="round" fill="none">
+    <path d="M116 392 L214 238 L300 318 L396 128"/>
+    <path d="M214 238 L396 128" opacity="0.45"/>
+    <path d="M116 392 L300 318" opacity="0.45"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="116" cy="392" r="34"/>
+    <circle cx="214" cy="238" r="40"/>
+    <circle cx="300" cy="318" r="34"/>
+    <circle cx="396" cy="128" r="44"/>
+  </g>
+  <g fill="#0F2027">
+    <circle cx="116" cy="392" r="14"/>
+    <circle cx="214" cy="238" r="17"/>
+    <circle cx="300" cy="318" r="14"/>
+    <circle cx="396" cy="128" r="19"/>
+  </g>
+</svg>
