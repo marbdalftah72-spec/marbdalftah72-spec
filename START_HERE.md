@@ -28,7 +28,7 @@ The work is the proof: each repository below states what was built, how it was m
 ### Systems and algorithms
 
 - [algorithms-encyclopedia-benchmark-lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) — classic algorithms from scratch in pure Python, property-tested against brute-force oracles.
-- [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) — educational compiler/interpreter lab: lexer, parser, bytecode VM, optimizer exercises.
+- [Saqr Compiler/Interpreter Lab](https://github.com/marbdalftah72-spec/saqr-language) — educational compiler/interpreter lab: lexer, parser, bytecode VM, optimizer exercises.
 
 ## How to read a repository here
 

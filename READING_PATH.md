@@ -17,7 +17,7 @@ repositories themselves, with their scope.
 | 4. NLP and RAG | [arabic-ai-research-platform](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | [lecture-qa-assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant), [arabic-ai-support-platform](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) |
 | 5. Collections and labs | [algorithms-encyclopedia-benchmark-lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | [ml-research-engineering-lab](https://github.com/marbdalftah72-spec/ml-research-engineering-lab), [data-analysis-platform](https://github.com/marbdalftah72-spec/data-analysis-platform) |
 | 6. Large documented data project | [rijal-al-isnad](https://github.com/marbdalftah72-spec/rijal-al-isnad) | 8,484 narrators rendered as a 16,968-page Arabic mind-map book |
-| 7. Small readable tool | [saqr-language](https://github.com/marbdalftah72-spec/saqr-language) | Educational compiler/interpreter lab: lexer, parser, bytecode VM, optimizer exercises |
+| 7. Small readable tool | [Saqr Compiler/Interpreter Lab](https://github.com/marbdalftah72-spec/saqr-language) | Educational compiler/interpreter lab: lexer, parser, bytecode VM, optimizer exercises |
 
 ## Measured Results, With Scope
 

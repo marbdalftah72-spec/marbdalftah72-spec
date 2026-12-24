@@ -9,7 +9,7 @@ How this profile's repositories are ranked, so visitors see a curated exhibit: s
 3. Advanced-Machine-Learning-Suite - churn benchmarking, tabular Q-Learning and Deep Q-Networks.
 4. algorithms-encyclopedia-benchmark-lab - algorithms from scratch, property tests against brute-force oracles, benchmarks.
 5. Neural-Network - structural-health crack classification (FFNN, BiLSTM, Custom CNN, MobileNetV2).
-6. saqr-language - an educational compiler/interpreter lab: lexer, parser, interpreter, bytecode VM, optimizer, Arabic documentation.
+6. [Saqr Compiler/Interpreter Lab](https://github.com/marbdalftah72-spec/saqr-language) - an educational compiler/interpreter lab: lexer, parser, interpreter, bytecode VM, optimizer, Arabic documentation.
 
 Scale proof: Rijal al-Isnad, a generated Arabic reference work covering 8,484 narrators across 16,968 pages.
 

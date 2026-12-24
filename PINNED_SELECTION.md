@@ -16,7 +16,7 @@ Six slots, in display order (left to right, top to bottom). Each slot does one j
 - Advanced-Machine-Learning-Suite — ROC-AUC 0.9040; Q-learning 78.5% greedy success on slippery FrozenLake.
 - Neural-Network — FFNN, BiLSTM, custom CNN and MobileNetV2 compared on cracked-surface classification.
 - data-analysis-platform — dataframe core, statistics engine, SQL executor.
-- saqr-language — educational compiler/interpreter lab: lexer, parser, bytecode VM.
+- [Saqr Compiler/Interpreter Lab](https://github.com/marbdalftah72-spec/saqr-language) — educational compiler/interpreter lab: lexer, parser, bytecode VM.
 
 ## Rules
 
