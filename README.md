@@ -84,3 +84,32 @@ Pick a track and read the repository README first — each one states its data, 
 - **Reproducibility** — documented setup, pinned inputs where practical, and tests for the core logic.
 - **Interfaces that show the work** — demos and reports expose inputs, outputs and failure cases, not only a final score.
 - **Honest limitations** — known gaps are written in the repository instead of being left for a reader to discover.
+
+## Highlights
+
+- Built **Rijal al-Isnad**, a 16,968-page Arabic mind-map reference covering 8,484 narrators, with a two-page spread for each narrator.
+- Contributed to **CogitoLearn**, a team project combining a conversational assistant with a talking character displayed through a Pepper's-ghost pyramid over a tablet or phone.
+- Worked on an **ELE 261** casting-image classification notebook using 7,348 images (5,638 train / 995 validation / 715 test) at 224×224 resolution.
+- Completed two Kaggle courses, with certificates dated 23 August 2026.
+- Launched five software projects on Product Hunt between 19 and 23 December 2026.
+- Submitted a financial-aid application for PyCon DE 2027; decision pending.
+
+## Toolbox
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+## How a project flows
+
+```mermaid
+flowchart LR
+    A[Data] --> B[Model]
+    B --> C[Evaluation with scope]
+    C --> D[Interface and report]
+    D --> E[Limitations, written down]
+```
