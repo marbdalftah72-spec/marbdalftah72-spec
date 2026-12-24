@@ -65,3 +65,22 @@ Python · Machine learning · Computer vision · NLP/RAG · Reinforcement learni
 - Portfolio: https://github.com/marbdalftah72-spec/portfolio
 
 Open to AI engineering opportunities and collaborations.
+
+## Start here
+
+Pick a track and read the repository README first — each one states its data, method, evaluation scope and limitations before any result.
+
+| Track | Start with | Then |
+|---|---|---|
+| Computer vision | [Computer Vision Inspection Suite](https://github.com/marbdalftah72-spec/computer-vision-inspection-suite) | [ELE261 PatchCore Casting Inspection](https://github.com/marbdalftah72-spec/ele261-patchcore-casting) · [OCR Document Platform](https://github.com/marbdalftah72-spec/ocr-document-platform) |
+| NLP / RAG | [Lecture QA Assistant](https://github.com/marbdalftah72-spec/lecture-qa-assistant) | [Document Intelligence Platform](https://github.com/marbdalftah72-spec/document-intelligence-platform) · [Chatbot Dialogue Platform](https://github.com/marbdalftah72-spec/chatbot-dialogue-platform) |
+| Machine learning | [ML Research Engineering Lab](https://github.com/marbdalftah72-spec/ml-research-engineering-lab) | [Advanced Machine Learning Suite](https://github.com/marbdalftah72-spec/advanced-machine-learning-suite) · [Anomaly Detection Platform](https://github.com/marbdalftah72-spec/anomaly-detection-platform) |
+| Reinforcement learning | [Inventory Optimization RL](https://github.com/marbdalftah72-spec/inventory-optimization-rl) | [AI Search & Pathfinding](https://github.com/marbdalftah72-spec/ai-search-algorithms-pathfinding) |
+| Foundations | [Algorithms Encyclopedia & Benchmark Lab](https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab) | [Data Analysis Platform](https://github.com/marbdalftah72-spec/data-analysis-platform) · [Database Systems Engineering Lab](https://github.com/marbdalftah72-spec/database-systems-engineering-lab) |
+
+## Engineering principles
+
+- **Evaluation before claims** — a metric is only reported with its dataset, split and scope.
+- **Reproducibility** — documented setup, pinned inputs where practical, and tests for the core logic.
+- **Interfaces that show the work** — demos and reports expose inputs, outputs and failure cases, not only a final score.
+- **Honest limitations** — known gaps are written in the repository instead of being left for a reader to discover.
