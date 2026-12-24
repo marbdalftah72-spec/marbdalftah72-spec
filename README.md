@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/marbdalftah72-spec/portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge" /></a>
+  <a href="https://marbdalftah72-spec.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/ammar-abdelfattah-ai/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/marbdalftah72-spec?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-Browse-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
@@ -62,7 +62,7 @@ Python · Machine learning · Computer vision · NLP/RAG · Reinforcement learni
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/ammar-abdelfattah-ai/
-- Portfolio: https://github.com/marbdalftah72-spec/portfolio
+- Portfolio: https://marbdalftah72-spec.github.io/portfolio/ (source: https://github.com/marbdalftah72-spec/portfolio)
 
 Open to AI engineering opportunities and collaborations.
 
@@ -87,7 +87,7 @@ Pick a track and read the repository README first — each one states its data, 
 
 ## Highlights
 
-- Built **Rijal al-Isnad**, a 16,968-page Arabic mind-map reference covering 8,484 narrators, with a two-page spread for each narrator.
+- Built [**Rijal al-Isnad**](https://github.com/marbdalftah72-spec/rijal-al-isnad), a 16,968-page Arabic mind-map reference covering 8,484 narrators, with a two-page spread for each narrator.
 - Contributed to **CogitoLearn**, a team project combining a conversational assistant with a talking character displayed through a Pepper's-ghost pyramid over a tablet or phone.
 - Worked on an **ELE 261** casting-image classification notebook using 7,348 images (5,638 train / 995 validation / 715 test) at 224×224 resolution.
 - Completed two Kaggle courses, with certificates dated 23 August 2026.
